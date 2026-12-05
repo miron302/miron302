@@ -16,7 +16,7 @@ Building cool shit for apple platforms.
 ```text
                      ..'          System Information
                  ,xNMM.           ------------------------
-               .OMMMMo            OS: macOS Sequoia 15.8.1 (24H212) x86_64
+               .OMMMMo            OS: macOS Tahoe 26.7.3 (25G342) x86_64
                lMM"               Kernel: Darwin 24.6.0
      .;loddo:.  .olloddol;.       Shell: zsh 5.9
      cKMMMMMMMMMMNWMMMMMMMMMM0:   Window Manager: Quartz Compositor
